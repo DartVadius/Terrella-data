@@ -1,0 +1,39 @@
+{
+ "format": 1,
+ "packs": [
+  {
+   "id": "railroads",
+   "version": 11,
+   "format": 1,
+   "file": "railroads-11.json",
+   "distribution": "free",
+   "layer": null,
+   "screens": [
+    "geopolitical"
+   ],
+   "title": {
+    "en": "Railways and ferries",
+    "uk": "Залізниці й пороми",
+    "ru": "Железные дороги и паромы",
+    "de": "Eisenbahnen und Fähren",
+    "fr": "Chemins de fer et ferries",
+    "es": "Ferrocarriles y transbordadores",
+    "pt": "Ferrovias e balsas"
+   },
+   "description": {
+    "en": "The world's railways and ferries from Natural Earth. Main lines in the free version. All lines in Pro.",
+    "uk": "Залізниці світу й пороми за даними Natural Earth. Магістралі — у безкоштовній версії. Усі дороги — у Pro.",
+    "ru": "Железные дороги мира и паромы по данным Natural Earth. Магистрали в бесплатной версии. Все дороги в Pro.",
+    "de": "Die Eisenbahnen und Fähren der Welt nach Natural Earth. Hauptstrecken in der kostenlosen Version. Alle Strecken in Pro.",
+    "fr": "Les chemins de fer et ferries du monde, d’après Natural Earth. Les grandes lignes dans la version gratuite. Toutes les lignes dans Pro.",
+    "es": "Los ferrocarriles y transbordadores del mundo según Natural Earth. Las líneas principales, en la versión gratuita. Todas las líneas, en Pro.",
+    "pt": "As ferrovias e balsas do mundo segundo o Natural Earth. As linhas principais na versão gratuita. Todas as linhas no Pro."
+   },
+   "licence": "CC BY 4.0",
+   "attribution": "Terrella · Natural Earth",
+   "source_url": "https://github.com/DartVadius/Terrella-data/tree/main/railroads",
+   "bytes": 4490487,
+   "sha256": "9a1c0ddd3f79a455b3f9fb1859fd3e3a3c03d9883221e57338f71b5a6ba0ac38"
+  }
+ ]
+}
