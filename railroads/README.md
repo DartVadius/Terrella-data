@@ -3,7 +3,7 @@
 The world's railways and ferries from Natural Earth. Main lines in the free version. All lines in Pro.
 
 - `railroads.json` — the pack in Terrella's own format: 10590 lines in 10° cells, six levels
-  of detail, two styles (main lines 2 dp, the rest 1 dp). For anything else, take the GeoJSON.
+  of detail, two styles (main lines 1.5 dp, the rest 1 dp). For anything else, take the GeoJSON.
 - `railroads.geojson` — the same railways as plain GeoJSON, 9435 LineStrings at the
   source's full detail, before Terrella's cut into cells and its simplification. Properties:
   `class` — Natural Earth's scale class (`1:80m` the most prominent … `1:3m`); `main` — the two

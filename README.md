@@ -7,6 +7,7 @@ folder with its own licence and credit line.
 | pack | what | licence |
 |---|---|---|
 | [`railroads`](railroads/) | Railways and ferries | CC BY 4.0 |
+| [`roads`](roads/) | Main roads | ODbL 1.0 |
 
 `catalog.json` is the app's index of the packs. The files here are generated; corrections are
 welcome as issues.

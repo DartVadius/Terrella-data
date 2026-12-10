@@ -3,9 +3,9 @@
  "packs": [
   {
    "id": "railroads",
-   "version": 11,
-   "format": 1,
-   "file": "railroads-11.json",
+   "version": 13,
+   "format": 2,
+   "file": "railroads-13.json",
    "distribution": "free",
    "layer": null,
    "screens": [
@@ -32,8 +32,42 @@
    "licence": "CC BY 4.0",
    "attribution": "Terrella · Natural Earth",
    "source_url": "https://github.com/DartVadius/Terrella-data/tree/main/railroads",
-   "bytes": 4490487,
-   "sha256": "9a1c0ddd3f79a455b3f9fb1859fd3e3a3c03d9883221e57338f71b5a6ba0ac38"
+   "bytes": 4301000,
+   "sha256": "0e231d7972307b14fcd272c5a74c6f5c5ce7b54afe506f034e49315648407760"
+  },
+  {
+   "id": "roads",
+   "version": 9,
+   "format": 2,
+   "file": "roads-9.json",
+   "distribution": "free",
+   "layer": null,
+   "screens": [
+    "geopolitical"
+   ],
+   "title": {
+    "en": "Main roads",
+    "uk": "Головні автодороги",
+    "ru": "Главные автодороги",
+    "de": "Fernstraßen",
+    "fr": "Grandes routes",
+    "es": "Carreteras principales",
+    "pt": "Rodovias principais"
+   },
+   "description": {
+    "en": "The world's motorways and main roads from OpenStreetMap. International routes and roads between capitals and major cities in the free version. All roads in Pro.",
+    "uk": "Автомагістралі й головні дороги світу за даними OpenStreetMap. Міжнародні траси й дороги між столицями та великими містами — у безкоштовній версії. Усі дороги — у Pro.",
+    "ru": "Автомагистрали и главные дороги мира по данным OpenStreetMap. Международные трассы и дороги между столицами и крупными городами в бесплатной версии. Все дороги в Pro.",
+    "de": "Die Autobahnen und Fernstraßen der Welt nach OpenStreetMap. Internationale Routen und Straßen zwischen Hauptstädten und Großstädten in der kostenlosen Version. Alle Straßen in Pro.",
+    "fr": "Les autoroutes et grandes routes du monde, d’après OpenStreetMap. Les itinéraires internationaux et les routes entre capitales et grandes villes dans la version gratuite. Toutes les routes dans Pro.",
+    "es": "Las autopistas y carreteras principales del mundo según OpenStreetMap. Las rutas internacionales y las carreteras entre capitales y grandes ciudades, en la versión gratuita. Todas las carreteras, en Pro.",
+    "pt": "As principais rodovias do mundo segundo o OpenStreetMap. As rotas internacionais e as rodovias entre capitais e grandes cidades na versão gratuita. Todas as rodovias no Pro."
+   },
+   "licence": "ODbL 1.0",
+   "attribution": "© OpenStreetMap contributors",
+   "source_url": "https://github.com/DartVadius/Terrella-data/tree/main/roads",
+   "bytes": 16655703,
+   "sha256": "88b087cd8ef76d4e45de20995433edb7d6989047c992063f3314797dad5e5561"
   }
  ]
 }
