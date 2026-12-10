@@ -37,37 +37,37 @@
   },
   {
    "id": "roads",
-   "version": 9,
+   "version": 10,
    "format": 2,
-   "file": "roads-9.json",
+   "file": "roads-10.json",
    "distribution": "free",
    "layer": null,
    "screens": [
     "geopolitical"
    ],
    "title": {
-    "en": "Main roads",
-    "uk": "Головні автодороги",
-    "ru": "Главные автодороги",
-    "de": "Fernstraßen",
-    "fr": "Grandes routes",
-    "es": "Carreteras principales",
-    "pt": "Rodovias principais"
+    "en": "Roads",
+    "uk": "Автодороги",
+    "ru": "Автодороги",
+    "de": "Straßen",
+    "fr": "Routes",
+    "es": "Carreteras",
+    "pt": "Rodovias"
    },
    "description": {
-    "en": "The world's motorways and main roads from OpenStreetMap. International routes and roads between capitals and major cities in the free version. All roads in Pro.",
-    "uk": "Автомагістралі й головні дороги світу за даними OpenStreetMap. Міжнародні траси й дороги між столицями та великими містами — у безкоштовній версії. Усі дороги — у Pro.",
-    "ru": "Автомагистрали и главные дороги мира по данным OpenStreetMap. Международные трассы и дороги между столицами и крупными городами в бесплатной версии. Все дороги в Pro.",
-    "de": "Die Autobahnen und Fernstraßen der Welt nach OpenStreetMap. Internationale Routen und Straßen zwischen Hauptstädten und Großstädten in der kostenlosen Version. Alle Straßen in Pro.",
-    "fr": "Les autoroutes et grandes routes du monde, d’après OpenStreetMap. Les itinéraires internationaux et les routes entre capitales et grandes villes dans la version gratuite. Toutes les routes dans Pro.",
-    "es": "Las autopistas y carreteras principales del mundo según OpenStreetMap. Las rutas internacionales y las carreteras entre capitales y grandes ciudades, en la versión gratuita. Todas las carreteras, en Pro.",
-    "pt": "As principais rodovias do mundo segundo o OpenStreetMap. As rotas internacionais e as rodovias entre capitais e grandes cidades na versão gratuita. Todas as rodovias no Pro."
+    "en": "Motorways and main roads from OpenStreetMap. International routes and roads between capitals and major cities in the free version. More roads in Pro.",
+    "uk": "Автомагістралі й головні дороги за даними OpenStreetMap. Міжнародні траси й дороги між столицями та великими містами — у безкоштовній версії. Більше доріг — у Pro.",
+    "ru": "Автомагистрали и главные дороги по данным OpenStreetMap. Международные трассы и дороги между столицами и крупными городами в бесплатной версии. Больше дорог в Pro.",
+    "de": "Autobahnen und Fernstraßen nach OpenStreetMap. Internationale Routen und Straßen zwischen Hauptstädten und Großstädten in der kostenlosen Version. Mehr Straßen in Pro.",
+    "fr": "Autoroutes et grandes routes, d’après OpenStreetMap. Les itinéraires internationaux et les routes entre capitales et grandes villes dans la version gratuite. Plus de routes dans Pro.",
+    "es": "Autopistas y carreteras principales según OpenStreetMap. Las rutas internacionales y las carreteras entre capitales y grandes ciudades, en la versión gratuita. Más carreteras, en Pro.",
+    "pt": "Autoestradas e rodovias principais segundo o OpenStreetMap. As rotas internacionais e as rodovias entre capitais e grandes cidades na versão gratuita. Mais rodovias no Pro."
    },
    "licence": "ODbL 1.0",
    "attribution": "© OpenStreetMap contributors",
    "source_url": "https://github.com/DartVadius/Terrella-data/tree/main/roads",
-   "bytes": 16655703,
-   "sha256": "88b087cd8ef76d4e45de20995433edb7d6989047c992063f3314797dad5e5561"
+   "bytes": 16655647,
+   "sha256": "a66a208dec3b0a165aba04bc4051bfb3ab13ce5ca0f1ca55d1b397b060094b13"
   }
  ]
 }

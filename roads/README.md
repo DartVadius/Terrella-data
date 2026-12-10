@@ -1,6 +1,6 @@
-# Main roads
+# Roads
 
-The world's motorways and main roads from OpenStreetMap. International routes and roads between capitals and major cities in the free version. All roads in Pro.
+Motorways and main roads from OpenStreetMap. International routes and roads between capitals and major cities in the free version. More roads in Pro.
 
 - `roads.json` — the pack in Terrella's own format: 111554 lines in 10° cells, six levels of
   detail, two styles (1.5 dp for the roads shown from ×4 and ×8, 1 dp for the rest). For
