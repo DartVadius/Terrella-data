@@ -1,0 +1,73 @@
+{
+ "format": 1,
+ "packs": [
+  {
+   "id": "railroads",
+   "version": 13,
+   "format": 2,
+   "file": "railroads-13.json",
+   "distribution": "free",
+   "layer": null,
+   "screens": [
+    "geopolitical"
+   ],
+   "title": {
+    "en": "Railways and ferries",
+    "uk": "Залізниці й пороми",
+    "ru": "Железные дороги и паромы",
+    "de": "Eisenbahnen und Fähren",
+    "fr": "Chemins de fer et ferries",
+    "es": "Ferrocarriles y transbordadores",
+    "pt": "Ferrovias e balsas"
+   },
+   "description": {
+    "en": "The world's railways and ferries from Natural Earth. Main lines in the free version. All lines in Pro.",
+    "uk": "Залізниці світу й пороми за даними Natural Earth. Магістралі — у безкоштовній версії. Усі дороги — у Pro.",
+    "ru": "Железные дороги мира и паромы по данным Natural Earth. Магистрали в бесплатной версии. Все дороги в Pro.",
+    "de": "Die Eisenbahnen und Fähren der Welt nach Natural Earth. Hauptstrecken in der kostenlosen Version. Alle Strecken in Pro.",
+    "fr": "Les chemins de fer et ferries du monde, d’après Natural Earth. Les grandes lignes dans la version gratuite. Toutes les lignes dans Pro.",
+    "es": "Los ferrocarriles y transbordadores del mundo según Natural Earth. Las líneas principales, en la versión gratuita. Todas las líneas, en Pro.",
+    "pt": "As ferrovias e balsas do mundo segundo o Natural Earth. As linhas principais na versão gratuita. Todas as linhas no Pro."
+   },
+   "licence": "CC BY 4.0",
+   "attribution": "Terrella · Natural Earth",
+   "source_url": "https://github.com/DartVadius/Terrella-data/tree/main/railroads",
+   "bytes": 4301000,
+   "sha256": "0e231d7972307b14fcd272c5a74c6f5c5ce7b54afe506f034e49315648407760"
+  },
+  {
+   "id": "roads",
+   "version": 12,
+   "format": 2,
+   "file": "roads-12.json",
+   "distribution": "free",
+   "layer": null,
+   "screens": [
+    "geopolitical"
+   ],
+   "title": {
+    "en": "Roads",
+    "uk": "Автодороги",
+    "ru": "Автодороги",
+    "de": "Straßen",
+    "fr": "Routes",
+    "es": "Carreteras",
+    "pt": "Rodovias"
+   },
+   "description": {
+    "en": "Motorways and main roads from OpenStreetMap. International routes and roads between capitals and major cities in the free version. More roads in Pro.",
+    "uk": "Автомагістралі й головні дороги за даними OpenStreetMap. Міжнародні траси й дороги між столицями та великими містами — у безкоштовній версії. Більше доріг — у Pro.",
+    "ru": "Автомагистрали и главные дороги по данным OpenStreetMap. Международные трассы и дороги между столицами и крупными городами в бесплатной версии. Больше дорог в Pro.",
+    "de": "Autobahnen und Fernstraßen nach OpenStreetMap. Internationale Routen und Straßen zwischen Hauptstädten und Großstädten in der kostenlosen Version. Mehr Straßen in Pro.",
+    "fr": "Autoroutes et grandes routes, d’après OpenStreetMap. Les itinéraires internationaux et les routes entre capitales et grandes villes dans la version gratuite. Plus de routes dans Pro.",
+    "es": "Autopistas y carreteras principales según OpenStreetMap. Las rutas internacionales y las carreteras entre capitales y grandes ciudades, en la versión gratuita. Más carreteras, en Pro.",
+    "pt": "Autoestradas e rodovias principais segundo o OpenStreetMap. As rotas internacionais e as rodovias entre capitais e grandes cidades na versão gratuita. Mais rodovias no Pro."
+   },
+   "licence": "ODbL 1.0",
+   "attribution": "© OpenStreetMap contributors",
+   "source_url": "https://github.com/DartVadius/Terrella-data/tree/main/roads",
+   "bytes": 14938922,
+   "sha256": "f2865a703de0cc243d2aeadb60a3020ccc347659a4bdce6da294328db3d8f347"
+  }
+ ]
+}
