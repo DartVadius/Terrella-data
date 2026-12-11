@@ -3,9 +3,9 @@
  "packs": [
   {
    "id": "railroads",
-   "version": 13,
+   "version": 15,
    "format": 2,
-   "file": "railroads-13.json",
+   "file": "railroads-15.json",
    "distribution": "free",
    "layer": null,
    "screens": [
@@ -32,8 +32,8 @@
    "licence": "CC BY 4.0",
    "attribution": "Terrella · Natural Earth",
    "source_url": "https://github.com/DartVadius/Terrella-data/tree/main/railroads",
-   "bytes": 4301000,
-   "sha256": "0e231d7972307b14fcd272c5a74c6f5c5ce7b54afe506f034e49315648407760"
+   "bytes": 3414243,
+   "sha256": "54e37a21c5c8fcd092d8048a04974b29a494e1ee2c668f7ef50182fa43f93f6b"
   },
   {
    "id": "roads",
