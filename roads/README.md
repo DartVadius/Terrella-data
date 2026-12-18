@@ -2,10 +2,10 @@
 
 Motorways and main roads from OpenStreetMap. International routes and roads between capitals and major cities in the free version. More roads in Pro.
 
-- `roads.json` — the pack in Terrella's own format: 111554 lines in 10° cells, six levels of
+- `roads.json` — the pack in Terrella's own format: 97605 lines in 10° cells, six levels of
   detail, two styles (1.5 dp for the roads shown from ×4 and ×8, 1 dp for the rest). For
   anything else, take the GeoJSON.
-- `roads.geojson` — the same roads as plain GeoJSON, 114915 LineStrings joined through junctions,
+- `roads.geojson` — the same roads as plain GeoJSON, 97969 LineStrings joined through junctions,
   at the pack's finest detail (simplified to 86 m). Properties: `main` — the roads Terrella
   shows first and draws wider; `min_zoom` — the zoom from which Terrella draws the line (×1 shows
   the whole globe).
@@ -27,6 +27,12 @@ theme (release 2026-11-18.0); segments from any source other than OpenStreetMap 
   trunk roads and the city links from ×64.
 - Where a road is seen to stop and go on a few dp further, the gap is closed by a short path over
   the deeper roads, or over OpenStreetMap's primary roads, shown from the same zoom.
+- Only the roads that connect cities: at each zoom a road is drawn when it lies on a way between two
+  cities of Terrella's map shown at that zoom, or on a loop through one; a road into the open is not
+  drawn at all. A road ends at a city within 4 dp of its dot on screen, never closer than 10 km; the
+  ramps connect, undrawn; a break in the data narrower than 1 dp on screen is bridged. Where a gap
+  to a city starts to show at a deeper zoom, the road in the data that closes it is shown from
+  there; where none does, the road waits for the zoom from which it reaches a city.
 
 ## Licence
 
