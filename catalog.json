@@ -3,9 +3,9 @@
  "packs": [
   {
    "id": "railroads",
-   "version": 17,
+   "version": 18,
    "format": 2,
-   "file": "railroads-17.json",
+   "file": "railroads-18.json",
    "distribution": "free",
    "layer": null,
    "screens": [
@@ -33,14 +33,14 @@
    "licence": "CC BY 4.0",
    "attribution": "Terrella · Natural Earth",
    "source_url": "https://github.com/DartVadius/Terrella-data/tree/main/railroads",
-   "bytes": 3414268,
-   "sha256": "1c15a8b77066996bfcd66a87bacc4a4e3e4e2632c732bbbdd31892380189d07d"
+   "bytes": 3576928,
+   "sha256": "336c7209b877aa695c933ebafe49afbc14a0af5128ed91a8632e694833e92ea7"
   },
   {
    "id": "roads",
-   "version": 13,
+   "version": 14,
    "format": 2,
-   "file": "roads-13.json",
+   "file": "roads-14.json",
    "distribution": "free",
    "layer": null,
    "screens": [
@@ -68,8 +68,43 @@
    "licence": "ODbL 1.0",
    "attribution": "© OpenStreetMap contributors",
    "source_url": "https://github.com/DartVadius/Terrella-data/tree/main/roads",
-   "bytes": 14938935,
-   "sha256": "6ecedcfd480468b9b68d220b2b4443507f3543fae037abeecc94eeb0b1d0b848"
+   "bytes": 15597309,
+   "sha256": "7be5bdeee92405223310a5b78767c1992631f20e8daf2d33223d14d05e4fe78d"
+  },
+  {
+   "id": "cities",
+   "version": 1,
+   "format": 1,
+   "file": "cities-1.json",
+   "distribution": "free",
+   "layer": "cities",
+   "screens": [
+    "geopolitical",
+    "build-your-own"
+   ],
+   "title": {
+    "en": "Cities",
+    "uk": "Міста",
+    "ru": "Города",
+    "de": "Städte",
+    "fr": "Villes",
+    "es": "Ciudades",
+    "pt": "Cidades"
+   },
+   "description": {
+    "en": "About 12,000 towns and cities in addition to the built-in ones, with an info card, search and the travel journal. About 100 of them show in the free version. The full effect is in Pro.",
+    "uk": "Близько 12 тисяч міст на додачу до вбудованих, з інформаційною карткою, пошуком та інтеграцією зі щоденником мандрівника. У безкоштовній версії видно близько 100 додаткових міст. Максимальний ефект у Pro-версії.",
+    "ru": "Около 12 тысяч городов в дополнение к встроенным, с информационной карточкой, поиском и интеграцией с дневником путешественника. В бесплатной версии видно около 100 дополнительных городов. Максимальный эффект в Pro-версии.",
+    "de": "Rund 12.000 Städte zusätzlich zu den eingebauten, mit Infokarte, Suche und Anbindung an das Reisetagebuch. In der kostenlosen Version sind etwa 100 zusätzliche Städte zu sehen. Die volle Wirkung in Pro.",
+    "fr": "Environ 12 000 villes en plus de celles intégrées, avec fiche d’information, recherche et intégration au journal de voyage. Une centaine de villes supplémentaires sont visibles dans la version gratuite. L’effet complet dans Pro.",
+    "es": "Unas 12 000 ciudades además de las incluidas, con ficha informativa, búsqueda e integración con el diario de viaje. En la versión gratuita se ven unas 100 ciudades más. El efecto completo, en Pro.",
+    "pt": "Cerca de 12 mil cidades além das incluídas, com cartão informativo, pesquisa e integração com o diário de viagem. Na versão gratuita veem-se cerca de 100 cidades a mais. O efeito completo, no Pro."
+   },
+   "licence": "CC BY 4.0",
+   "attribution": "GeoNames (CC BY 4.0)",
+   "source_url": "https://github.com/DartVadius/Terrella-data/tree/main/cities",
+   "bytes": 714170,
+   "sha256": "00f5b8b50d09f62b4dbee35434df4908f4a7dc2ddd9abf0189feb25a627a3c50"
   }
  ]
 }

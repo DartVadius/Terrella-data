@@ -2,13 +2,14 @@
 
 The world's railways and ferries from Natural Earth. Main lines in the free version. More lines in Pro.
 
-- `railroads.json` — the pack in Terrella's own format: 6290 lines in 10° cells, six levels
+- `railroads.json` — the pack in Terrella's own format: 7295 lines in 10° cells, six levels
   of detail, two styles (main lines 1.5 dp, the rest 1 dp). For anything else, take the GeoJSON.
-- `railroads.geojson` — the same railways as plain GeoJSON, 5354 LineStrings at the
+- `railroads.geojson` — the same railways as plain GeoJSON, 6323 LineStrings at the
   source's full detail, before Terrella's cut into cells and its simplification. Properties:
   `class` — Natural Earth's scale class (`1:80m` the most prominent … `1:3m`); `main` — the two
   top classes, which Terrella draws wider; `min_zoom` — the zoom from which Terrella draws the
-  line (×1 shows the whole globe).
+  line (×1 shows the whole globe; 1000 — never on its own); `min_zoom_with_cities` — the same
+  while the cities pack is drawn.
 
 ## What was done to the source
 
@@ -22,7 +23,8 @@ Then only the lines that connect cities: at each zoom a line is drawn when it li
 two cities of Terrella's map shown at that zoom, or on a loop through one; a line into the open is
 not drawn at all. A line ends at a city within 4 dp of its dot on screen, never closer than 3 km.
 Where a gap to a city starts to show at a deeper zoom, the line in the data that closes it is shown
-from there; where none does, the line waits for the zoom from which it reaches a city.
+from there; where none does, the line waits for the zoom from which it reaches a city. With the
+cities pack drawn there are more cities to connect, so a line may appear earlier, or only then.
 
 ## Licence
 
