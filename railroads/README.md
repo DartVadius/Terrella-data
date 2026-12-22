@@ -1,6 +1,6 @@
 # Railways and ferries
 
-The world's railways and ferries from Natural Earth. Main lines in the free version. More lines in Pro.
+The world's railways and ferries. Main lines in the free version. More lines in Pro.
 
 - `railroads.json` — the pack in Terrella's own format: 7295 lines in 10° cells, six levels
   of detail, two styles (main lines 1.5 dp, the rest 1 dp). For anything else, take the GeoJSON.
